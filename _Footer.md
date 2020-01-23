@@ -1,0 +1,1 @@
+# You can find the preview of the website [here](https://cade-exe.github.io/GalacTech-Website/)!
